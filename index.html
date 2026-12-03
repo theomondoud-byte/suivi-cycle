@@ -84,7 +84,7 @@ footer{padding:16px;font-size:13px;color:var(--mute)}
     <label class="chk"><input id="corr" type="checkbox" checked>Corriger selon l’heure de mesure</label>
     <label class="chk"><input id="retro" type="checkbox" checked>Afficher en rose la fenêtre réellement fertile (rétrospective : ovulation −5 à +1 jour)</label>
     <details class="leg"><summary>Estimation et interprétation</summary><p id="stinfo" class="small"></p><p id="estnote" class="small"></p><p id="itxt" class="small"></p></details>
-<details class="leg"><summary>Légende</summary><h3>Zones colorées</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="fw" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Période fertile (méthode Cyclamen)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="inf" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Période infertile</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="fw est" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Période fertile estimée (cycle en cours, d’après l’ovulation estimée)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="rf" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Fenêtre réellement fertile, rétrospective (ovulation −5 à +1 jour)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="ow" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Plage d’ovulation estimée</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="ov" x1="14" x2="14" y1="0" y2="16"/></svg><span>Jour d’ovulation estimé : trait plein si la température l’a confirmé</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="ov eo" x1="14" x2="14" y1="0" y2="16"/></svg><span>Jour d’ovulation estimé : trait pâle si non confirmé</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="2" fill="var(--mid)"/></svg><span>Aujourd’hui</span></li></ul><h3>Ligne « Interp. »</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#f0a12b"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">F</text></svg><span>Jour fertile</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#fbefb0"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">Is</text></svg><span>Soir infertile, après observation de la journée</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#ddd"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">?</text></svg><span>Fertilité inconnue</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#f3d86b"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">Ij</text></svg><span>Jour infertile (dès le 3ᵉ matin de température haute et stable)</span></li></ul><h3>Température</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="ln" x1="2" x2="26" y1="8" y2="8"/><circle class="dt" cx="14" cy="8" r="3.5"/></svg><span>Température (corrigée selon l’heure si l’option est cochée)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="nm" x1="1" x2="27" y1="8" y2="8" stroke-width="1.5"/></svg><span>NMB : niveau moyen bas (moyenne des 6 points bas)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="th" x1="1" x2="27" y1="8" y2="8" stroke-width="1.5"/></svg><span>Trait haut (NMB + 0,3 °C)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><circle class="dt" cx="14" cy="8" r="3"/><circle class="ring2" cx="14" cy="8" r="6.5"/></svg><span>Point bas retenu pour le NMB</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><circle class="dt" cx="14" cy="8" r="3"/><circle class="ring" cx="14" cy="8" r="6.5"/></svg><span>Points hauts du décalage thermique (3 points)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="nm pv" x1="1" x2="27" y1="5" y2="5" stroke-width="1.5"/><line class="th pv" x1="1" x2="27" y1="11" y2="11" stroke-width="1.5"/></svg><span>Lignes pâles : NMB et trait haut provisoires (cycle en cours, décalage non confirmé)</span></li></ul><h3>Règles, glaire, sensation</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><path d="M1 15V12 L8 12 L20 12 L27 12 V15Z" fill="#c2493d" fill-opacity=".85"/></svg><span>Règles faibles : courbe rouge basse</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><path d="M1 15V7 L8 7 L20 7 L27 7 V15Z" fill="#c2493d" fill-opacity=".85"/></svg><span>Règles moyennes : courbe rouge à mi-hauteur</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><path d="M1 15V1 L8 1 L20 1 L27 1 V15Z" fill="#c2493d" fill-opacity=".85"/></svg><span>Règles abondantes : courbe rouge haute</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="var(--mute)">S</text></svg><span>Sensation sèche</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#2a7fc0">H</text></svg><span>Sensation humide</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#2a7fc0">M</text></svg><span>Sensation mouillée</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#2a7fc0">L</text></svg><span>Sensation lubrifiée</span></li></ul><h3>Divers</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text class="un" x="14" y="13" text-anchor="middle" font-size="14">♥</text></svg><span>Union</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="13" text-anchor="middle" font-size="11" fill="var(--acc)">✎</text></svg><span>Note</span></li></ul><p class="small">Glissez le graphique pour voir tout le cycle ; appuyez longuement sur un jour pour voir et modifier ses valeurs.</p></details>
+<details class="leg"><summary>Légende</summary><h3>Zones colorées</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="fw" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Période fertile (méthode Cyclamen)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="inf" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Période infertile</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="fw est" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Période fertile estimée (cycle en cours, d’après l’ovulation estimée)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="rf" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Fenêtre réellement fertile, rétrospective (ovulation −5 à +1 jour)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect class="ow" x="1" y="1" width="26" height="14" rx="2"/></svg><span>Plage d’ovulation estimée</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="ov" x1="14" x2="14" y1="0" y2="16"/></svg><span>Jour d’ovulation estimé : trait plein si la température l’a confirmé</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="ov eo" x1="14" x2="14" y1="0" y2="16"/></svg><span>Jour d’ovulation estimé : trait pâle si non confirmé</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="2" fill="var(--mid)"/></svg><span>Aujourd’hui</span></li></ul><h3>Ligne « Interp. »</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#f0a12b"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">F</text></svg><span>Jour fertile</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#fbefb0"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">Is</text></svg><span>Soir infertile, après observation de la journée</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#ddd"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">?</text></svg><span>Fertilité inconnue</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="26" height="14" rx="3" fill="#f3d86b"/><text x="14" y="12" text-anchor="middle" font-size="10" font-weight="700" fill="#222">Ij</text></svg><span>Jour infertile (dès le 3ᵉ matin de température haute et stable)</span></li></ul><h3>Température</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="ln" x1="2" x2="26" y1="8" y2="8"/><circle class="dt" cx="14" cy="8" r="3.5"/></svg><span>Température (corrigée selon l’heure si l’option est cochée)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="nm" x1="1" x2="27" y1="8" y2="8" stroke-width="1.5"/></svg><span>NMB : niveau moyen bas (moyenne des 6 points bas)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="th" x1="1" x2="27" y1="8" y2="8" stroke-width="1.5"/></svg><span>Trait haut (NMB + 0,3 °C) — Cyclamen</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="nm" x1="1" x2="27" y1="8" y2="8" stroke-width="1.5"/></svg><span>Ligne de couverture : plus haute des 6 températures précédentes — Sensiplan</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="th" x1="1" x2="27" y1="8" y2="8" stroke-width="1.5"/></svg><span>Ligne à +0,2 °C au-dessus de la couverture — Sensiplan</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><circle class="dt" cx="14" cy="8" r="3"/><circle class="ring2" cx="14" cy="8" r="6.5"/></svg><span>Point bas retenu pour le NMB</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><circle class="dt" cx="14" cy="8" r="3"/><circle class="ring" cx="14" cy="8" r="6.5"/></svg><span>Points hauts du décalage thermique (3 points)</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><line class="nm pv" x1="1" x2="27" y1="5" y2="5" stroke-width="1.5"/><line class="th pv" x1="1" x2="27" y1="11" y2="11" stroke-width="1.5"/></svg><span>Lignes pâles : NMB et trait haut provisoires (cycle en cours, décalage non confirmé)</span></li></ul><h3>Règles, glaire, sensation</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><path d="M1 15V12 L8 12 L20 12 L27 12 V15Z" fill="#c2493d" fill-opacity=".85"/></svg><span>Règles faibles : courbe rouge basse</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><path d="M1 15V7 L8 7 L20 7 L27 7 V15Z" fill="#c2493d" fill-opacity=".85"/></svg><span>Règles moyennes : courbe rouge à mi-hauteur</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><path d="M1 15V1 L8 1 L20 1 L27 1 V15Z" fill="#c2493d" fill-opacity=".85"/></svg><span>Règles abondantes : courbe rouge haute</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="var(--mute)">S</text></svg><span>Sensation sèche</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#2a7fc0">H</text></svg><span>Sensation humide</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#2a7fc0">M</text></svg><span>Sensation mouillée</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#2a7fc0">L</text></svg><span>Sensation lubrifiée</span></li></ul><h3>Divers</h3><ul class="lg"><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text class="un" x="14" y="13" text-anchor="middle" font-size="14">♥</text></svg><span>Union</span></li><li><svg class="sw" viewBox="0 0 28 16" aria-hidden="true"><text x="14" y="13" text-anchor="middle" font-size="11" fill="var(--acc)">✎</text></svg><span>Note</span></li></ul><p class="small">Glissez le graphique pour voir tout le cycle ; appuyez longuement sur un jour pour voir et modifier ses valeurs.</p></details>
     <details class="leg"><summary>Prédictions</summary><label>Modèle<select id="pmodel"><option value="perso">Moyenne de vos cycles</option><option value="ogino">Calendrier Ogino-Knaus</option><option value="std28">Cycle standard de 28 jours</option><option value="cler">Cyclamen (observation seule)</option></select></label><div id="pout"></div></details>
   </section>
 
@@ -95,11 +95,15 @@ footer{padding:16px;font-size:13px;color:var(--mute)}
 
   <section><details><summary>Statistiques</summary><ul id="stats"></ul></details></section>
   <section><details><summary>Réglages de la courbe</summary>
+    <label>Méthode d’interprétation<select id="meth"><option value="cler">Cyclamen (CLER)</option><option value="sensi">Sensiplan</option></select></label>
+    <p id="minfo" class="small"></p>
     <label>Correction horaire<select id="cm"><option value="perso">Personnalisée d’après vos cycles</option><option value="fixe">Pente fixe</option></select></label>
     <label>Pente fixe (°C par heure d’écart)<input id="coef" type="number" step="0.01" min="0" max="0.5"></label>
+    <div id="clerOpts">
     <label class="chk"><input id="r4" type="checkbox">Les 4 premiers jours des règles sont infertiles (moins de 35 ans et 12 derniers cycles d’au moins 26 jours)</label>
     <label class="chk"><input id="d2" type="checkbox">Interprétation à 2 dixièmes (4ᵉ point haut), seulement si votre moniteur l’a repérée</label>
     <label class="chk"><input id="cons" type="checkbox">Choisir les 6 points bas uniquement parmi des points consécutifs</label>
+    </div>
     <label>Date de naissance (facultatif)<input id="bd" type="date"></label>
     <p id="cinfo" class="small"></p>
   </details></section>
@@ -136,7 +140,7 @@ footer{padding:16px;font-size:13px;color:var(--mute)}
     </details>
   </section>
 
-  <footer>Estimation indicative : cette application ne remplace pas une méthode contraceptive. Version 1.11.0</footer>
+  <footer>Estimation indicative : cette application ne remplace pas une méthode contraceptive. Version 1.12.0</footer>
 </main>
 
 <div id="bigwrap" hidden><div class="bn"><button id="bprev" class="alt" aria-label="Cycle précédent">‹</button><span id="bigcyc"></span><button id="bnext" class="alt" aria-label="Cycle suivant">›</button><button id="bigclose">Fermer</button></div><div id="bigchart"></div></div>
@@ -189,6 +193,7 @@ function pickLow(T,i){
 }
 /* Cycle en cours, décalage pas encore confirmé : niveau moyen bas et trait haut PROVISOIRES, calculés sur les points connus */
 function provisional(T){
+  if(SENSI())return provisionalS(T);
   if(T.length<6)return null;
   const lw=pickLow(T,T.length);
   if(lw.length<6)return null;
@@ -201,6 +206,7 @@ function provisional(T){
    trait haut = NMB + 0,3 ; 3 points qui se suivent, hauts (≥ trait haut) et stables (≤ 0,1 °C entre le 1er et le 3ᵉ).
    Option « 2 dixièmes » : trait haut = NMB + 0,2 et il faut un 4ᵉ point haut et stable. */
 function shift(T){
+  if(SENSI())return shiftS(T);
   const specs=cfg.d2?[[0.3,3],[0.2,4]]:[[0.3,3]];
   for(let i=6;i<T.length;i++){
     const lw=pickLow(T,i);
@@ -256,13 +262,85 @@ function cycles(raw){
     const sh=shift(T);
     let pl=0;while(isP(data[addDays(s0,pl)]))pl++;
     let gs=null;for(let k=0;k<(nx?diff(nx,s0):60)&&gs==null;k++){const e=data[addDays(s0,k)];if(e&&(e.m==="crémeuse"||e.m==="filant"))gs=k+1;}
-    return{s:s0,pl,gs,e:nx,len:nx?diff(nx,s0):null,T,sh,fh:sh?T[sh.i].n:null,cf:sh?T[sh.c].n:null};
+    let cfv=sh?T[sh.c].n:null,sp=null;
+    if(sh&&SENSI()){sp=sensiClose(s0,cfv);cfv=sp.cf;}
+    return{s:s0,pl,gs,e:nx,len:nx?diff(nx,s0):null,T,sh,fh:sh?T[sh.i].n:null,cf:cfv,sp};
   });
+}
+
+/* ---------- Sensiplan (Malteser, Allemagne) : règles adaptées ----------
+   Température : ligne de couverture = le plus haut des 6 températures qui précèdent le 1er point haut.
+   3 points hauts consécutifs au-dessus de la ligne, le 3ᵉ au moins 0,2 °C au-dessus ; sinon un 4ᵉ point au-dessus de la ligne suffit ;
+   si le 2ᵉ ou le 3ᵉ retombe sur la ligne ou dessous, il est ignoré et le 4ᵉ doit être à 0,2 °C ou plus au-dessus.
+   Fin de la phase fertile : le soir du plus tardif entre la confirmation thermique et le 3ᵉ jour après le pic de glaire.
+   Début de cycle : règle des 5 jours ou règle « moins 8 », d’après le 1er point haut des cycles précédents (12 derniers). */
+const SENSI=()=>cfg.meth==="sensi";
+function shiftS(T){
+  const E=1e-6;
+  for(let i=6;i<T.length;i++){
+    const lw=T.slice(i-6,i),cl=Math.max(...lw.map(x=>x.t)),low=lw.map((x,j)=>i-6+j);
+    if(!(T[i].t>cl+E))continue;
+    const b=T[i+1],c3=T[i+2],d4=T[i+3];
+    if(!b||!c3)continue;
+    const bo=b.t>cl+E,co=c3.t>cl+E;
+    if(bo&&co){
+      if(c3.t>=cl+0.2-E)return{i,base:cl,d:0.2,c:i+2,low,S:true,k:3};
+      if(d4&&d4.t>cl+E)return{i,base:cl,d:0.2,c:i+3,low,S:true,k:4};
+    }else if((bo||co)&&d4&&d4.t>=cl+0.2-E){
+      return{i,base:cl,d:0.2,c:i+3,low,S:true,k:5,ign:bo?i+2:i+1};
+    }
+  }
+  return null;
+}
+function provisionalS(T){
+  if(T.length<6)return null;
+  const E=1e-6;
+  for(let i=6;i<T.length;i++){
+    const lw=T.slice(i-6,i),cl=Math.max(...lw.map(x=>x.t));
+    if(T.slice(i).every(x=>x.t>cl+E))return{S:true,base:cl,thr:cl+0.2,low:lw.map((x,j)=>i-6+j),streak:T.length-i};
+  }
+  const n=T.length,lw=T.slice(-6),cl=Math.max(...lw.map(x=>x.t));
+  return{S:true,base:cl,thr:cl+0.2,low:lw.map((x,j)=>n-6+j),streak:0};
+}
+/* Pic de glaire Sensiplan : dernier jour de la meilleure qualité (glaire ou sensation) du cycle, jusqu’au jour lim */
+function sensiPeak(s0,lim){
+  let best=-1,P=null;
+  for(let k=1;k<=lim;k++){const q=mq(data[addDays(s0,k-1)]);if(q!=null&&q>=1&&q>=best){best=q;P=k;}}
+  return{P,best:P==null?0:best};
+}
+/* Jour de fermeture : le soir du plus tardif entre la confirmation thermique (jour ct) et le pic de glaire + 3 */
+function sensiClose(s0,ct){
+  const pk=sensiPeak(s0,ct+3);
+  return{cf:pk.P!=null?Math.max(ct,pk.P+3):ct,P:pk.P,best:pk.best,tc:ct};
+}
+/* Début de cycle : d’après le jour du 1er point haut des (au plus) 12 cycles précédents évalués */
+function sensiRule(prev){
+  const h=prev.filter(x=>x.e&&x.sh).slice(-12),n=h.length;
+  if(!n)return{n:0,last:0,kind:"none",E:null};
+  const E=Math.min(...h.map(x=>x.fh));
+  if(n>=12||E<=12)return{n,E,last:Math.max(0,E-8),kind:"m8"};
+  return{n,E,last:5,kind:"j5"};
+}
+function codesS(c,rl){
+  const K=c.e?c.len:Math.max(1,diff(today(),c.s)+1),out=[],last=rl?rl.last:0;
+  let broken=false;
+  for(let k=1;k<=K;k++){
+    const q=mq(data[addDays(c.s,k-1)]);
+    if(!broken&&k<=last&&q!=null&&q>=2)broken=true;
+    let r;
+    if(c.sh&&k>c.cf)r="Ij";
+    else if(c.sh&&k===c.cf)r="Is";
+    else if(k<=last&&!broken)r="Ij";
+    else r="F";
+    out.push(r);
+  }
+  return out;
 }
 /* Ligne « Fertilité » : F jour fertile (dès la 1re glaire sentie ou vue), Ij infertile (dès le 3ᵉ matin haut et stable),
    Is soir infertile après observation, ? fertilité inconnue (lendemain d’union, règles, pas d’observation).
    Après un épisode de glaire sans décalage : infertilité retrouvée à partir du 4ᵉ soir de sensation sèche sans glaire. */
-function codesOf(c){
+function codesOf(c,rl){
+  if(SENSI())return codesS(c,rl);
   const K=c.e?c.len:Math.max(1,diff(today(),c.s)+1),out=[];
   let fert=false,dry=0;
   for(let k=1;k<=K;k++){
@@ -345,8 +423,9 @@ function analyse(C,k){
   }
   const lens=C.slice(0,k).map(x=>x.len).filter(Boolean).slice(-6);
   const L=lens.length?Math.min(40,Math.max(21,Math.round(lens.reduce((a,b)=>a+b)/lens.length))):28;
-  const cd=codesOf(c);
-  return{...c,L,ov,ovu:ov.day,nh:prior.length,cd,gs:cd.indexOf("F")+1||null,prov:(!c.e&&!c.sh)?provisional(c.T):null};
+  const rl=SENSI()?sensiRule(C.slice(0,k)):null;
+  const cd=codesOf(c,rl);
+  return{...c,rl,L,ov,ovu:ov.day,nh:prior.length,cd,gs:cd.indexOf("F")+1||null,prov:(!c.e&&!c.sh)?provisional(c.T):null};
 }
 const ovSrc=o=>({"temp+glaire":"d’après le décalage thermique et le pic de glaire","temp":"d’après le décalage thermique seul","glaire":"d’après le pic de glaire seul","calendrier":"d’après vos cycles précédents"})[o&&o.src]||"";
 function ovShort(o,dd){
@@ -375,7 +454,14 @@ function render(){
     let cls,a,b;
     const est=ovShort(cur.ov,dd);
     const cd=cur.cd[n-1]||"?";
-    if(cd==="Ij"&&cur.sh){cls="low";a="Jour infertile";b="Infertile depuis le matin du jour "+cur.cf+" ("+dd(cur.cf)+") : 3ᵉ point haut et stable. "+est;}
+    if(SENSI()){
+      const rl=cur.rl||{last:0,kind:"none"};
+      if(cd==="Ij"&&cur.sh&&n>cur.cf){cls="low";a="Jour infertile";b="Phase infertile post-ovulatoire, depuis le soir du jour "+cur.cf+" ("+dd(cur.cf)+"). "+est;}
+      else if(cd==="Ij"){cls="low";a="Jour infertile";b="Début de cycle infertile ("+(rl.kind==="j5"?"règle des 5 jours":"règle moins 8")+" : jours 1 à "+rl.last+"), tant qu’aucun pic de glaire n’apparaît. "+est;}
+      else if(cd==="Is"){cls="mid";a="Soir infertile";b="La phase fertile se termine ce soir (jour "+cur.cf+"). "+est;}
+      else{cls="high";a="Jour fertile";b=(cur.sh?"Elle se ferme le soir du jour "+cur.cf+" ("+dd(cur.cf)+")":"Elle se ferme le soir du 3ᵉ point haut confirmé, au plus tôt 3 jours après le pic de glaire")+". "+est;}
+    }
+    else if(cd==="Ij"&&cur.sh){cls="low";a="Jour infertile";b="Infertile depuis le matin du jour "+cur.cf+" ("+dd(cur.cf)+") : 3ᵉ point haut et stable. "+est;}
     else if(cd==="Ij"){cls="low";a="Jour infertile";b="4 premiers jours des règles (option activée dans les réglages). "+est;}
     else if(cd==="F"){cls="high";a="Jour fertile";b=(cur.gs?"Ouvert par la glaire depuis le jour "+cur.gs+". ":"")+"Il se ferme au 3ᵉ matin de température haute et stable. "+est;}
     else if(cd==="Is"){cls="mid";a="Soir infertile";b="Infertile le soir, après observation de toute la journée. "+est;}
@@ -421,15 +507,15 @@ function drawChart(A,N,big){
   if(ov&&ov.day!=null&&ov.day<=N){const ox=xc(ov.day),sure=ov.state==="confirmée",end=ox>W-90;s+="<line class='ov"+(sure?"":" eo")+"' x1='"+ox+"' x2='"+ox+"' y1='"+Y0+"' y2='"+Yb+"'/><text class='tx' x='"+(ox+(end?-3:3))+"' y='"+(Y0+10)+"' text-anchor='"+(end?"end":"start")+"'>Ovulation"+(sure?"":" estimée")+"</text>";}
   if(A.sh){
     const nm=y(A.sh.base),th=y(A.sh.base+A.sh.d);
-    s+="<line class='nm' x1='"+L+"' x2='"+(W-R)+"' y1='"+nm+"' y2='"+nm+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(nm+10)+"' text-anchor='end'>NMB "+num(A.sh.base)+"</text>";
-    s+="<line class='th' x1='"+L+"' x2='"+(W-R)+"' y1='"+th+"' y2='"+th+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(th-3)+"' text-anchor='end'>trait haut "+num(A.sh.base+A.sh.d)+"</text>";
+    s+="<line class='nm' x1='"+L+"' x2='"+(W-R)+"' y1='"+nm+"' y2='"+nm+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(nm+10)+"' text-anchor='end'>"+(A.sh.S?"ligne de couverture ":"NMB ")+num(A.sh.base)+"</text>";
+    s+="<line class='th' x1='"+L+"' x2='"+(W-R)+"' y1='"+th+"' y2='"+th+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(th-3)+"' text-anchor='end'>"+(A.sh.S?"+0,2 ":"trait haut ")+num(A.sh.base+A.sh.d)+"</text>";
     T.slice(A.sh.i,A.sh.c+1).forEach(p=>s+="<circle class='ring' cx='"+xc(p.n)+"' cy='"+y(p.t)+"' r='8'/>");
     if($("#interp").checked)A.sh.low.forEach(j=>s+="<circle class='ring2' cx='"+xc(T[j].n)+"' cy='"+y(T[j].t)+"' r='8'/>");
   }
   if(A.prov&&$("#interp").checked){
     const pv=A.prov,nm=y(pv.base),th=y(pv.thr);
-    s+="<line class='nm pv' x1='"+L+"' x2='"+(W-R)+"' y1='"+nm+"' y2='"+nm+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(nm+10)+"' text-anchor='end'>NMB provisoire "+num(pv.base)+"</text>";
-    s+="<line class='th pv' x1='"+L+"' x2='"+(W-R)+"' y1='"+th+"' y2='"+th+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(th-3)+"' text-anchor='end'>à atteindre "+num(pv.thr)+" ("+Math.min(pv.streak,3)+"/3)</text>";
+    s+="<line class='nm pv' x1='"+L+"' x2='"+(W-R)+"' y1='"+nm+"' y2='"+nm+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(nm+10)+"' text-anchor='end'>"+(pv.S?"couverture provisoire ":"NMB provisoire ")+num(pv.base)+"</text>";
+    s+="<line class='th pv' x1='"+L+"' x2='"+(W-R)+"' y1='"+th+"' y2='"+th+"'/><text class='tx' x='"+(W-R-2)+"' y='"+(th-3)+"' text-anchor='end'>"+(pv.S?"+0,2 à atteindre ":"à atteindre ")+num(pv.thr)+" ("+Math.min(pv.streak,3)+"/3)</text>";
     pv.low.forEach(j=>s+="<circle class='ring2' cx='"+xc(T[j].n)+"' cy='"+y(T[j].t)+"' r='8'/>");
   }
   if($("#retro").checked&&retroOk(A)){const a=Math.max(1,A.ov.lo-5),b=Math.min(N,A.ov.hi+1);s+="<rect class='rf' x='"+xl(a)+"' y='"+(Y0+1)+"' width='"+(b-a+1)*CW+"' height='"+(PH-2)+"'/><text class='tx' x='"+(xl(a)+3)+"' y='"+(Yb-6)+"'>Fenêtre réellement fertile</text>";}
@@ -533,7 +619,7 @@ function start(){
   $("#lock").hidden=true;$("#app").hidden=false;
   $("#corr").checked=cfg.corr2!==false;fill("");render();
   ["url","key","email"].forEach(k=>$("#"+k).value=cfg[k]||"");
-  $("#coef").value=coef();$("#r4").checked=!!cfg.r4;$("#d2").checked=!!cfg.d2;$("#cons").checked=!!cfg.cons;$("#cm").value=cfg.cm||"perso";$("#bd").value=cfg.bd||"";loadExtra();
+  $("#coef").value=coef();$("#r4").checked=!!cfg.r4;$("#d2").checked=!!cfg.d2;$("#cons").checked=!!cfg.cons;$("#cm").value=cfg.cm||"perso";$("#meth").value=cfg.meth==="sensi"?"sensi":"cler";methUi();$("#bd").value=cfg.bd||"";loadExtra();
   sync();
 }
 async function autoUnlock(){
@@ -761,7 +847,7 @@ function setCfg(k,id){
   cfg[k]=v;localStorage.setItem("cfg",JSON.stringify(cfg));render();
 }
 $("#coef").onchange=()=>setCfg("coef","#coef");
-$("#r4").onchange=$("#d2").onchange=$("#cons").onchange=$("#cm").onchange=$("#bd").onchange=()=>{cfg.r4=$("#r4").checked;cfg.d2=$("#d2").checked;cfg.cons=$("#cons").checked;cfg.cm=$("#cm").value;cfg.bd=$("#bd").value;localStorage.setItem("cfg",JSON.stringify(cfg));render();};
+$("#r4").onchange=$("#d2").onchange=$("#cons").onchange=$("#cm").onchange=$("#bd").onchange=$("#meth").onchange=()=>{cfg.meth=$("#meth").value==="sensi"?"sensi":"cler";methUi();cfg.r4=$("#r4").checked;cfg.d2=$("#d2").checked;cfg.cons=$("#cons").checked;cfg.cm=$("#cm").value;cfg.bd=$("#bd").value;localStorage.setItem("cfg",JSON.stringify(cfg));render();};
 $("#interp").onchange=$("#retro").onchange=render;
 
 function explain(A){
@@ -769,6 +855,7 @@ function explain(A){
   $("#retro").parentElement.style.display=retroOk(A)?"":"none";
   $("#estnote").textContent=ovShort(o,dd)+" "+o.notes.join(" ")+(A.e||o.state==="confirmée"?"":" Estimation indicative : elle sera remplacée dès que la température aura confirmé l’ovulation.");
   if(!$("#interp").checked){el.innerHTML="";return;}
+  if(SENSI()){el.innerHTML=explainS(A,dd);return;}
   const mk=o.mk,L=[];
   L.push(A.gs?"<b>Ouverture</b> : première glaire sentie ou vue au jour "+A.gs+" ; le couple est fertile à partir de ce jour.":"<b>Ouverture</b> : aucune glaire sentie ou vue notée ce cycle.");
   L.push(mk.P!=null?"<b>Pic de glaire</b> : dernier jour de glaire de type fertile (mouillée, lubrifiée ou filante) au jour "+mk.P+""+" ; "+(mk.drops?mk.drops+" jour(s) suivant(s) avec une glaire moins fertile.":"aucun jour suivant noté avec une glaire moins fertile pour l’instant."):"<b>Pic de glaire</b> : "+(mk.seen?"aucun jour de glaire de type fertile noté.":"aucune glaire notée ce cycle (ce n’est pas bloquant : la température suffit)."));
@@ -791,6 +878,33 @@ function explain(A){
   L.push("<b>Résultat</b> : "+ovShort(o,dd)+(o.notes.length?" "+o.notes.join(" "):""));
   el.innerHTML=L.join("<br>");
 }
+function explainS(A,dd){
+  const o=A.ov,T=A.T,L=[],rl=A.rl||{n:0,last:0,kind:"none",E:null},sh=A.sh,mk=o.mk;
+  const lvl=["aucune","humide ou épaisse","mouillée","lubrifiée ou filante"];
+  const K=A.e?A.len:Math.max(1,diff(today(),A.s)+1);
+  if(rl.kind==="none")L.push("<b>Début de cycle</b> : aucun cycle précédent avec décalage thermique confirmé : aucun jour infertile au début, la phase fertile commence dès le jour 1.");
+  else{
+    let br=null;for(let k=1;k<=rl.last;k++){const q=mq(data[addDays(A.s,k-1)]);if(q!=null&&q>=2){br=k;break;}}
+    L.push("<b>Début de cycle ("+(rl.kind==="j5"?"règle des 5 jours":"règle moins 8")+")</b> : "+(rl.kind==="j5"?"le 1er point haut de vos "+rl.n+" cycle(s) précédent(s) n’est jamais venu avant le jour 13 (le plus précoce : jour "+rl.E+") : jours 1 à 5 infertiles.":"le 1er point haut le plus précoce de vos "+rl.n+" dernier(s) cycle(s) est au jour "+rl.E+" ; le dernier jour infertile est ce jour − 8 = jour "+rl.last+(rl.last<1?" (aucun jour infertile au début)":"")+".")+(br?" Une glaire fertile apparaît au jour "+br+" : la phase infertile s’arrête ce jour-là.":""));
+  }
+  const pk=sh?{P:A.sp.P,best:A.sp.best}:sensiPeak(A.s,K);
+  L.push(pk.P!=null?"<b>Pic de glaire</b> : dernier jour de la meilleure qualité de glaire ou de sensation du cycle ("+lvl[pk.best]+") : jour "+pk.P+". La phase fertile ne peut se terminer que le soir du jour "+(pk.P+3)+" (pic + 3 jours).":"<b>Pic de glaire</b> : aucune glaire ni sensation fertile notée ce cycle.");
+  if(sh){
+    const lw=sh.low.map(j=>T[j]),hi=T.slice(sh.i,sh.c+1);
+    L.push("<b>Ligne de couverture</b> : la plus haute des 6 températures qui précèdent le 1er point haut (jours "+lw.map(x=>x.n).join(", ")+") = "+num(sh.base)+" °C ; ligne à +0,2 °C = "+num(sh.base+0.2)+" °C.");
+    L.push("<b>Points hauts</b> : "+hi.map(x=>"J"+x.n+" ("+num(x.t)+")").join(", ")+". "+(sh.k===3?"Le 3ᵉ point haut atteint +0,2 °C au-dessus de la ligne : décalage confirmé.":sh.k===4?"Le 3ᵉ point haut n’atteint pas +0,2 °C : un 4ᵉ point au-dessus de la ligne est nécessaire, il est présent.":"Le point du jour "+T[sh.ign].n+" est retombé sur la ligne ou en dessous : il est ignoré, et le 4ᵉ point atteint +0,2 °C : décalage confirmé."));
+    const tc=T[sh.c].n;
+    L.push("<b>Fermeture</b> : le soir du jour "+A.cf+" ("+dd(A.cf)+"), le plus tardif entre la confirmation thermique (jour "+tc+") et "+(pk.P!=null?"le pic de glaire + 3 (jour "+(pk.P+3)+")":"le pic de glaire (aucune glaire fertile notée : fermeture sur la température seule, à prendre avec prudence)")+".");
+  }else if(A.prov){
+    const p=A.prov;
+    L.push("<b>Provisoire : ligne de couverture</b> : "+num(p.base)+" °C (plus haute des 6 dernières températures avant les points hauts). Il faut 3 points au-dessus de cette ligne, le 3ᵉ à "+num(p.thr)+" °C ou plus (+0,2), ou un 4ᵉ point au-dessus de la ligne. Points hauts consécutifs à ce jour : "+Math.min(p.streak,3)+"/3.");
+  }else L.push("<b>Température</b> : "+(T.length<7?"il faut au moins 7 températures (6 puis un point haut) pour tracer la ligne de couverture.":"aucun décalage thermique confirmé selon les règles Sensiplan."));
+  const tw=o.tw;
+  if(tw)L.push("<b>Ovulation, par la température</b> : le 1er point haut est au jour "+tw.fh+" et l’ovulation le précède de 1 à 2 jours"+(tw.lo<tw.hi-1?" (plage élargie par des jours sans mesure)":"")+" : jours "+tw.lo+" à "+tw.hi+".");
+  if(mk.P!=null)L.push("<b>Ovulation, par la glaire</b> : le plus souvent entre 1 jour avant et 2 jours après le pic : jours "+Math.max(1,mk.P-1)+" à "+(mk.P+2)+".");
+  L.push("<b>Résultat</b> : "+ovShort(o,dd)+(o.notes.length?" "+o.notes.join(" "):""));
+  return L.join("<br>");
+}
 function stats(C){
   const cl=C.filter(c=>c.e),ln=cl.map(c=>c.len),ovs=C.map((c,k)=>analyse(C,k)).filter(a=>a.e&&a.ov.day!=null&&a.ov.src!=="calendrier");
   const avg=a=>Math.round(a.reduce((x,y)=>x+y,0)/a.length*10)/10,li=["Cycles terminés : "+cl.length];
@@ -806,6 +920,9 @@ function stats(C){
   if(cfg.bd)li.push("Âge : "+Math.floor((Date.now()-new Date(cfg.bd))/31557600000)+" ans");
   $("#stats").innerHTML=li.map(x=>"<li><span>"+x+"</span></li>").join("");
 }
+const MINFO={cler:"Cyclamen (CLER) : niveau moyen bas des 6 points les plus bas, trait haut à +0,3 °C, 3 points hauts et stables ; la glaire ouvre la période fertile, seule la température la ferme.",
+ sensi:"Sensiplan (adaptation) : ligne de couverture = plus haute des 6 températures précédentes ; 3 points hauts dont le 3ᵉ à +0,2 °C (ou un 4ᵉ point) ; fin de la phase fertile le soir du plus tardif entre la confirmation thermique et le pic de glaire + 3 jours ; début de cycle : règle des 5 jours ou moins 8 d’après vos cycles précédents. Les options propres à Cyclamen sont masquées."};
+function methUi(){const m=cfg.meth==="sensi"?"sensi":"cler";$("#clerOpts").style.display=m==="sensi"?"none":"";$("#minfo").textContent=MINFO[m];}
 let lastA=null,lastN=0,md=null;
 function openDlg(d){
   md=d;fill("m",d);
