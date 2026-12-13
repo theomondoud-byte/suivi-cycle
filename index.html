@@ -126,7 +126,7 @@ footer{padding:16px;font-size:13px;color:var(--mute)}
       <summary>Sauvegarde</summary>
       <button id="exp" class="alt">Exporter (fichier chiffré)</button>
       <label>Importer une sauvegarde (fichier chiffré)<input id="imp" type="file"></label>
-      <label>Importer mes données depuis « cler » (CSV ou JSON)<input id="impx" type="file" accept=".csv,.json,.txt"></label>
+      <label>Importer mes données depuis « cler » ou les règles d’un export Flo (CSV ou JSON)<input id="impx" type="file" accept=".csv,.json,.txt"></label>
       <label>Nouvelle phrase secrète<input id="np" type="password" autocomplete="off"></label>
       <button id="chg" class="alt">Changer la phrase secrète</button>
       <button id="rst" class="alt">Réinitialiser cet appareil</button>
@@ -140,7 +140,7 @@ footer{padding:16px;font-size:13px;color:var(--mute)}
     </details>
   </section>
 
-  <footer>Estimation indicative : cette application ne remplace pas une méthode contraceptive. Version 1.12.0</footer>
+  <footer>Estimation indicative : cette application ne remplace pas une méthode contraceptive. Version 1.13.0</footer>
 </main>
 
 <div id="bigwrap" hidden><div class="bn"><button id="bprev" class="alt" aria-label="Cycle précédent">‹</button><span id="bigcyc"></span><button id="bnext" class="alt" aria-label="Cycle suivant">›</button><button id="bigclose">Fermer</button></div><div id="bigchart"></div></div>
@@ -768,12 +768,34 @@ function toEntry(f){
   }
   return d?{d,t,h,m,p}:null;
 }
+/* Export Flo : operationalData.cycles = règles (début, fin inclus, intensité par jour depuis le début : 1 faible, 2 moyenne, 3 forte, 4 caillots).
+   Seules les règles sont lues ; aucun autre contenu de l’export n’est importé. Jours sans intensité : moyenne. */
+function floPeriods(o){
+  const cy=o&&o.operationalData&&o.operationalData.cycles;
+  if(!Array.isArray(cy))return null;
+  const out={},lv={1:2,2:3,3:4,4:4};
+  cy.forEach(c=>{
+    const a=pdate(c.period_start_date||""),b=pdate(c.period_end_date||"");
+    if(!a||!b||b<a)return;
+    let it={};try{it=typeof c.period_intensity==="string"?JSON.parse(c.period_intensity||"{}"):(c.period_intensity||{});}catch{}
+    for(let k=0;k<=diff(b,a)&&k<20;k++)out[addDays(a,k)]=lv[it[k]]||3;
+  });
+  return out;
+}
 $("#impx").onchange=async e=>{
   const f=e.target.files[0];if(!f)return;
   const msg=$("#bkmsg");
   try{
     const txt=await f.text();let R;
-    try{R=collect(JSON.parse(txt),[])}catch{R=csv(txt)}
+    let J=null;try{J=JSON.parse(txt)}catch{}
+    const fp=J&&floPeriods(J);
+    if(fp){
+      let n=0,keep=0;
+      for(const d in fp){const o=data[d]||{};if(o.p){keep++;continue;}data[d]={...o,p:fp[d],u:Date.now()};n++;}
+      await persist();render();msg.textContent=n+" jours de règles importés (export Flo, règles seulement)"+(keep?" ; "+keep+" jours déjà renseignés conservés":"")+".";sync();
+      e.target.value="";return;
+    }
+    try{R=collect(J!=null?J:JSON.parse(txt),[])}catch{R=csv(txt)}
     const agg={};
     R.forEach(r=>{
       const x=toEntry(r);if(!x)return;
